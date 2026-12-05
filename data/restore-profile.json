@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "xingta-switch",
   "region": "cn",
-  "gameVersion": "2.1.1",
-  "manifestSha256": "f050c5b46529656b3dbf4c6db51c594d802b0f21d8639122dc5f93f797dbc188",
-  "ledgerSha256": "272b4cdd6647a6a3574606bf43262ed213af21744b2b4e14e33928199f33a978",
+  "gameVersion": "2.2.0",
+  "manifestSha256": "409c6111b1a0586e108744c6dc003b0e190604566eb9c93170d89d95063be388",
+  "ledgerSha256": "ebd188331cfd702436fd9047a7f752165d59073d7554f07f95bbffbac54499e3",
   "baselineSha256": "95415e630fbe384663c2591acba3669da0fa728dd49f5472fe187e71b62566de",
   "authorities": {
     "IR": {
@@ -18,11 +18,11 @@
     },
     "PS": {
       "relativePath": "Persistent_Store/ss_win.mani",
-      "sourceSha256": "ef5f72065b6e2561ac4b2b4ebd3bc62d3fe704a4055d7ed42e961c648f6a634d",
+      "sourceSha256": "029cc181221fc77c2ecce2cbfabc6ced9c67d27c5640ba7304e0157c6805969e",
       "sourceVersion": {
-        "RES_VER": "2611262000",
+        "RES_VER": "2612041347",
         "CLIENT_VER": "2.0.0",
-        "GAME_VER": "2.1.1"
+        "GAME_VER": "2.2.0"
       }
     }
   },
@@ -700,19 +700,19 @@
       }
     },
     {
-      "layer": "IR",
+      "layer": "PS",
       "name": "char_avg_2d_avg3_128.unity3d",
       "official": {
         "exists": true,
-        "md5": "dd4296ab2d1b51caff6e136e92d5a7d6",
-        "sha256": "7f02fced8d8e92f089bb521b644130e0551675201c04809c9b6753198f3eb2ab",
-        "size": 845903
+        "md5": "1fcf1ec95fdf28b2d199c02597b0156a",
+        "sha256": "57ff901ccbebf20ce838c1651a5a1137939b94ebdaf74f4e77a9e9328af52011",
+        "size": 845097
       },
       "post": {
         "file": "char_avg_2d_avg3_128.unity3d",
-        "md5": "b03c132afc9431e22c778f0e464a5411",
-        "sha256": "f0ad4e4dae35f39710bafe3204bbabf85035b379363516bd8b3249c2751d6302",
-        "size": 850110
+        "md5": "13019dad0bc1bc6fc10de9f0d103e9c6",
+        "sha256": "9b7d9209b5cc6cdd749a03ec9ce5aa5c682bf4bf1c388522c5929a39d075be54",
+        "size": 851269
       }
     },
     {
@@ -1552,15 +1552,15 @@
       "name": "icon-0.unity3d",
       "official": {
         "exists": true,
-        "md5": "af027bc8c9219b941adb1c93cfb6d5be",
-        "sha256": "1476223081d924349b5b70adb294e62e5c511f7ff6f474301ba679dfadcc05ad",
-        "size": 68825399
+        "md5": "21ecd94f90640ffcf147726c70e731df",
+        "sha256": "1ef21d153223f5cf18ecf181d3302682aa141e1f3e2ccf43327108d12e9753d0",
+        "size": 69125182
       },
       "post": {
         "file": "icon-0.unity3d",
-        "md5": "083e075d590939b68e679c5574ddeaa0",
-        "sha256": "3667008b949bc8bed9e5b3d0e80e6e26e34434286de4727c4309e23d373aad0f",
-        "size": 69042003
+        "md5": "971023d6011398be3b2fd2c87f6850c6",
+        "sha256": "d64ef02bec0b79591a24564c19cf215aa4640b9396938b5570d1ba5b8a7a0042",
+        "size": 69343518
       }
     },
     {
@@ -1568,15 +1568,15 @@
       "name": "icon-1.unity3d",
       "official": {
         "exists": true,
-        "md5": "00d685a78c7ddb95d834b944122d93cb",
-        "sha256": "a874442f01ea6bf50c8d36080630ceb627972c2fd71221bfc7cddc67fd437582",
-        "size": 32075072
+        "md5": "7bc91421ca8f78829a356763382c87c2",
+        "sha256": "1138f00acfc0890a7986a760bdbe8214baf06df45445f334fe408ec0f458641f",
+        "size": 32745792
       },
       "post": {
         "file": "icon-1.unity3d",
-        "md5": "15691a162f09081bf95e0606b91ca50d",
-        "sha256": "de8dfc6871eeb359416a217acf7ffb51e7e7af04b6cc0710b3f9fa4e8dc49b74",
-        "size": 32128586
+        "md5": "0e5135f458a54ae813b45de355d73f61",
+        "sha256": "dc07e2c2e3eef226a049471a7414a51095a4af18d49d29303fbb18c559ca6ed0",
+        "size": 32799576
       }
     },
     {
@@ -1584,15 +1584,15 @@
       "name": "icon-2.unity3d",
       "official": {
         "exists": true,
-        "md5": "2a36eee8cb27c3ce4c7e78625a162859",
-        "sha256": "93716d5e4243689823a1e8791a8e1864738bbc0b1a256aed3c075a94c912b87d",
-        "size": 37982798
+        "md5": "fae8a3e456f02009f78434f04a137140",
+        "sha256": "504bd39f510ca7e088712ec70da67da0dcce04af007e4b4e9bcf0d1b11fdae0c",
+        "size": 38316575
       },
       "post": {
         "file": "icon-2.unity3d",
-        "md5": "02d3478333665ebf87f8adc9365880f4",
-        "sha256": "001e62f5f316060b3520b18e15b450ee94cc8cb22c6a071aba6d32540ba99b47",
-        "size": 38069106
+        "md5": "652d8423b8e02721cb6601b02b3cf564",
+        "sha256": "b1863e8ab2c947ca43cc56d17e4670525f10cf03a030034734488226074c5d86",
+        "size": 38403536
       }
     },
     {
@@ -1600,15 +1600,15 @@
       "name": "icon-3.unity3d",
       "official": {
         "exists": true,
-        "md5": "2168ad04d641a248578012e2a8b35173",
-        "sha256": "727a908831d8e91f8f1f209688fa1537b5ef55a2de7ba2432c697c19e75e427c",
-        "size": 31611367
+        "md5": "32937e43600097e35c614b487718f1cf",
+        "sha256": "9ac97154e7b1555c671f7e20ff2da5f6d63a4d6524d2f56d6d099a9d0c22b8ac",
+        "size": 32211582
       },
       "post": {
         "file": "icon-3.unity3d",
-        "md5": "10018d7377592353f7f48fc4339b257a",
-        "sha256": "f31d9cf334c03caa735cb67acacbb430211d4ef6dc302c66af3f470be21cf232",
-        "size": 31681130
+        "md5": "40e009076a3fb17ef66e5afc530fe727",
+        "sha256": "90ea51206881f4dc877aa41a1ae8618a739b760b2569b11f358ef6e4607fa24d",
+        "size": 32281610
       }
     },
     {
@@ -1616,15 +1616,15 @@
       "name": "icon-4.unity3d",
       "official": {
         "exists": true,
-        "md5": "be7ef1df099dd232b13247723fd4e6fb",
-        "sha256": "3448d06862cad83d208d0d602fbb33501ee2b64960acdb79f0aa0f850f713348",
-        "size": 43791082
+        "md5": "3bfe493e779642f61c63df1a79fbeb29",
+        "sha256": "49ba06a1f985b6d9f561df191b371cb8c447390756abcfc46ef3139157c7adbc",
+        "size": 44539575
       },
       "post": {
         "file": "icon-4.unity3d",
-        "md5": "eea321cc8521385bed6ca24a2713d3f2",
-        "sha256": "ed5ae5a4b9f7190f4f4edc25197f608ed192b63f0d50c8d03a7c2e8a4927b18a",
-        "size": 43877211
+        "md5": "d73529ef08d09b49391ff92afb033641",
+        "sha256": "5a624399b2efed3ef2c569309709754350b086b14feb58b7973d50b4bde05be0",
+        "size": 44626187
       }
     },
     {
@@ -1632,15 +1632,15 @@
       "name": "icon-5.unity3d",
       "official": {
         "exists": true,
-        "md5": "a25d02a53acd167bfb0677dac3df00e6",
-        "sha256": "9c46084195b4077cf4e17e29b4c666a330a1d23aca93f333482314ef124f8590",
-        "size": 38385108
+        "md5": "ae040edfbd38ab7a7d407eb0c4e63b41",
+        "sha256": "01445a62653fd678ac55d6444749776dbf0881ac1bd798775c258627edf02e94",
+        "size": 38908265
       },
       "post": {
         "file": "icon-5.unity3d",
-        "md5": "b0465cb93fac10f6f6a13efe1a07e2c2",
-        "sha256": "6dad49b96ae8f974450b9b0f165d1f6403b11318077a56973bf97ae61c5517c2",
-        "size": 38470949
+        "md5": "d054e8c9ece167d14dd68ac5590d0b8b",
+        "sha256": "02176e9bd011d7c598842ede62a1f1bf1397b971be08c8b396bf90844b2fb055",
+        "size": 38994730
       }
     },
     {
@@ -1648,15 +1648,15 @@
       "name": "icon-6.unity3d",
       "official": {
         "exists": true,
-        "md5": "edf8dd99589b65f947339a43c4e51606",
-        "sha256": "56d03c7ca060afef6b89c28bf6373a9b6914ad414985a02d3aef28c53c96afc0",
-        "size": 34766106
+        "md5": "bd3f0e5087b0f2147748fce9fa30a811",
+        "sha256": "603e1bd5cbf932c88f295c13831bb162519632c4fe0e290168464b7eb30c7081",
+        "size": 35481690
       },
       "post": {
         "file": "icon-6.unity3d",
-        "md5": "ca12b493a3eaffa55d42650f72d5305d",
-        "sha256": "0f9918ba55a8c7951eacaa00a4560fd3d73df61931869622d60e24e6b8f8574f",
-        "size": 34845350
+        "md5": "ee0b7f55a9e2889409952c69fbc56609",
+        "sha256": "d22f8e84169add0a102513cb92b9e247438bb7851772d1820981b52197fe602d",
+        "size": 35561268
       }
     },
     {
@@ -1664,15 +1664,15 @@
       "name": "icon-7.unity3d",
       "official": {
         "exists": true,
-        "md5": "34f4c2b629af3d8d778aa4c96d75a068",
-        "sha256": "aa3e881913287fc6a797ee2242d6920a05ea0e3042f1ed44b5ca273f988efd22",
-        "size": 55717375
+        "md5": "6612026680fe658e96859b3ebfbb7ad5",
+        "sha256": "d1f6ef2ffbb60ac3c35f401fdbf42f640513c8d876d1e0c15fa4269e09497618",
+        "size": 56290750
       },
       "post": {
         "file": "icon-7.unity3d",
-        "md5": "7753422b94d6d634e9491d1b40f8ae57",
-        "sha256": "19c3863864fd3a4617a17c16682bcef160190f458fff5ebb9d1018e34a70791c",
-        "size": 55847250
+        "md5": "3cd33637db60a021ae6152e43c8700c2",
+        "sha256": "0c79001eb393ceaef3e8f11fb51237e32da32e8d53ca3bec9241c6e590067835",
+        "size": 56421330
       }
     },
     {
@@ -1680,15 +1680,15 @@
       "name": "icon-8.unity3d",
       "official": {
         "exists": true,
-        "md5": "72f7d96769e05f7ec07dab185b5bd1d9",
-        "sha256": "593ea1ede9854f7cfa3c3a85727603fb52ea042eba9e613c07fa3b7cd519a23f",
-        "size": 45575866
+        "md5": "62e09e101855c5aaec6e2a1896bffa1e",
+        "sha256": "c6bd16d37fab9e0f55c09d39eda49728aa412998b3a92af03d10eb42cb1f8c20",
+        "size": 47408457
       },
       "post": {
         "file": "icon-8.unity3d",
-        "md5": "ef2d7a7e46af2f08dcef87f330140265",
-        "sha256": "3fd6e1f94f9703d3abebadb75fc88ecf1d410dda00d0fd8d1493cf776a6d5cae",
-        "size": 45681455
+        "md5": "4953376cacb4ee099f61a34f0d2073f4",
+        "sha256": "9cc59971f827c1ed76ae4aabf1387fd0b74cd0e01ec56956f1e76c658f6847b7",
+        "size": 47516927
       }
     },
     {
@@ -1696,15 +1696,15 @@
       "name": "icon-9.unity3d",
       "official": {
         "exists": true,
-        "md5": "7948c1a9dfe99a6bea5509e16b324849",
-        "sha256": "e070e6e3fb0ecd0d3396b228da5a1c008af12c07edc1215586bef17305ad023e",
-        "size": 43445375
+        "md5": "562a04bce800647ba28f84d7e5fc6d26",
+        "sha256": "1715ade7502065549eed996a42106fc6b354c56f594593826be3095d4d797c0d",
+        "size": 43887652
       },
       "post": {
         "file": "icon-9.unity3d",
-        "md5": "ded7aa5cc06d2ce4cb1acdd76f37d6f8",
-        "sha256": "f091e5fe35ad35894f4443f1349bcda61e851267012caf3ef8de15d3ab2ce34b",
-        "size": 43543624
+        "md5": "faf5fbcc8b6961b27122e0f6edc3d70b",
+        "sha256": "509f1c67f3f1925c33b779b959091fb8cfbf5c0be8ce4d3bd15638800e9bdfe2",
+        "size": 43986056
       }
     },
     {
@@ -1712,15 +1712,15 @@
       "name": "icon-a.unity3d",
       "official": {
         "exists": true,
-        "md5": "ee1ec3e4213e1b68cff0c478e0e022a9",
-        "sha256": "d8ed0a459e255aa5a9d8a64dec599fb8a6e0e7e4f3fb2cd898f44816f32f5278",
-        "size": 48083003
+        "md5": "583a84794f464ba317a38c81d6482a86",
+        "sha256": "838cd90a96dc01d1f40a9a889c4c0cfcb2f61c4227db8ab43aee00b3cb904d54",
+        "size": 49109921
       },
       "post": {
         "file": "icon-a.unity3d",
-        "md5": "2de6d11155fdf8ce9c379fd4db73f613",
-        "sha256": "53e4924859a78598527102c27bbb954ee327b329d36195c13d77b37b82e08e9c",
-        "size": 48224283
+        "md5": "8dec68ce58d0e5760b662027a81ebbc1",
+        "sha256": "e92d35f10d9354baf28639524ef81e9cefed991e70617025af65382106a980e2",
+        "size": 49252623
       }
     },
     {
@@ -1728,15 +1728,15 @@
       "name": "icon-b.unity3d",
       "official": {
         "exists": true,
-        "md5": "8c1f160a63f772910e4a22872334fbdc",
-        "sha256": "05bcf6cf7f1e8b40506d896291a2abc0eb79d2cb04ba80bfb90905fee3e5a08f",
-        "size": 30159987
+        "md5": "1ac0a689d0e5b672be95075c23ad667e",
+        "sha256": "590213527d316609515d77f7e421a6cbb0ea879e837d752f1e157fa7f12d9a4d",
+        "size": 31569954
       },
       "post": {
         "file": "icon-b.unity3d",
-        "md5": "5db4a88f49f6c3545060be0ed029cbb2",
-        "sha256": "dbd589cd68ce1bd44893ae8fa160b74d7804d403ff1785216547fc933027ccd1",
-        "size": 30217457
+        "md5": "540ef207ff8ef93a49ab1ade89218f0c",
+        "sha256": "15cf7d6c3b4c857949a7294ad83b8f93709debc60e1d56e34d5cfa39bceda90e",
+        "size": 31630016
       }
     },
     {
@@ -1744,15 +1744,15 @@
       "name": "icon-c.unity3d",
       "official": {
         "exists": true,
-        "md5": "ce6aa12aaff993ae4faff66696cb77e4",
-        "sha256": "a9eac1ffb9b5ccb799165d5c2ad7b1595617e137162687c33b87ebeec7a3f53d",
-        "size": 43884513
+        "md5": "0e295792c60d8687a131a010e63b6993",
+        "sha256": "328ed6a968516cb796d4f9e69f54ecf914404af47ee77f8d7d66804e64e6a5fb",
+        "size": 44447096
       },
       "post": {
         "file": "icon-c.unity3d",
-        "md5": "0757256dd01678af1fbadad4f1873487",
-        "sha256": "40d44f6c4e732945bbfa1e69fa8f6e1d678ea0b576525c8892034a6162c47f1d",
-        "size": 44019189
+        "md5": "51bcf1cb4f99be510ac68936f96626aa",
+        "sha256": "d1694c9d1524317eb41d7290ea022182d74e67fe8cedca6a98838ea10510148e",
+        "size": 44582263
       }
     },
     {
@@ -1760,15 +1760,15 @@
       "name": "icon-d.unity3d",
       "official": {
         "exists": true,
-        "md5": "a84dd2b2840c465354b878d85661259d",
-        "sha256": "db331f8b58f937d5799ef0e93188ca63805bfd7606b2fbcc9cb497260e940769",
-        "size": 34803648
+        "md5": "a15162fd3ce3a4c51e559aed7d3c25a2",
+        "sha256": "9062defea05b8f294352c115c35cc97c24d72b4e114663e21a4653b027272c96",
+        "size": 35656018
       },
       "post": {
         "file": "icon-d.unity3d",
-        "md5": "0cb8b433df1173d0605c09e4120611d0",
-        "sha256": "742976d80e1d6b28e00760b3fcca4ee5e4dcfc9a71c02b17c8c8870616d08ad7",
-        "size": 34865719
+        "md5": "3c787f95070948485e6336bf973e6bdb",
+        "sha256": "3b94d1b68f9ac8508daf50d02391c821ba67c309b52a449d50b5e07ba314e582",
+        "size": 35719123
       }
     },
     {
@@ -1776,15 +1776,15 @@
       "name": "icon-e.unity3d",
       "official": {
         "exists": true,
-        "md5": "56a47d6a439785181a2bb5c54ebffc18",
-        "sha256": "0353929563d544175c87fc37cdd43f3708ca31cda2a0bd44fabb116792fd0bba",
-        "size": 44812513
+        "md5": "7eb27f9077a3ab6f0ed1870b15eac0ea",
+        "sha256": "f15400a499b41d888d2049f550d67f90effef67802f807c618fe3564b1a90791",
+        "size": 45047585
       },
       "post": {
         "file": "icon-e.unity3d",
-        "md5": "1b4da7de88fdb993115fb9f5dd49b52e",
-        "sha256": "02b6d3729e77e44d07f3d2e27f5c0de9532ba5da8591d067e604d8f77971425c",
-        "size": 44908581
+        "md5": "55d062bca7843b020748cc1526da9658",
+        "sha256": "9d2aeaa1dad849c491026624dde8587d0ee1dd231e545dcffdab7aa330eb97eb",
+        "size": 45144556
       }
     },
     {
@@ -1792,15 +1792,15 @@
       "name": "icon-f.unity3d",
       "official": {
         "exists": true,
-        "md5": "f32424dfb658470e9e78a60d8bdf6391",
-        "sha256": "762f6bac5fa22b22618038dbaea5bb1928fafb02d7a14f5bb7e2c1d774b06274",
-        "size": 34926903
+        "md5": "37ddc188a81ec433e9ec6e53511973c0",
+        "sha256": "d4f3495c816cf88572fbd71d8557fb1b33c7ab2216d4b3a9e89413ec477ee9ae",
+        "size": 36405096
       },
       "post": {
         "file": "icon-f.unity3d",
-        "md5": "dbff52bd5d2cd9a70aa8a46ad6d696e8",
-        "sha256": "18df52b9cbd5d879de84cb81d030ae997c79a57616c8089779e50d9855760cd7",
-        "size": 34992128
+        "md5": "ba6ad316f155f01ec6756f232c804288",
+        "sha256": "4cbd594aebad9f1cc1d012e47b0b56fc8b583d793d2b18915b5d533799616311",
+        "size": 36471599
       }
     },
     {
@@ -2060,51 +2060,51 @@
       }
     },
     {
-      "layer": "IR",
+      "layer": "PS",
       "name": "ui_gachacover_cover_10139.unity3d",
       "official": {
         "exists": true,
-        "md5": "39b38b12f7d606c3bb51fd45b041f999",
-        "sha256": "6102dd72f61b383b25161dcc2362daa78f7ab1b1e36e78794f5b2352440638b9",
-        "size": 12287722
+        "md5": "6e49fff22e29ee4eec2d3b256429c039",
+        "sha256": "d3ea39e7d1668a114d94e496554aba81ef83b69e18fdbb2403db89cd212edf25",
+        "size": 12287807
       },
       "post": {
         "file": "ui_gachacover_cover_10139.unity3d",
-        "md5": "02428073009bf3d0e492ab0aa75a3d14",
-        "sha256": "4690637b65c1a0907c1554bb5988fe6cdd6ffa7b2915044f6e75096a87a3fe47",
-        "size": 12195271
+        "md5": "bdf9198a4bc3dfcb92d3a73fbc6111c8",
+        "sha256": "1be0fb56c842ce54071e6fe7ec02059c6c4c5c50c6c25a9eb5d7888d2a3c29a9",
+        "size": 12195337
       }
     },
     {
-      "layer": "IR",
+      "layer": "PS",
       "name": "ui_gachacover_cover_10160.unity3d",
       "official": {
         "exists": true,
-        "md5": "32055bf448f155fa6ea6ff46af1bf7d8",
-        "sha256": "ffaf768a5d5db25d684a349ed24b76a0989dc4cfa84a1755ad052a25a228abda",
+        "md5": "796e7d5f064e7c210f1193bc4c128ee1",
+        "sha256": "8580ca1ed1028dea9962659780a896f328414453fa43c09f5473cedf704c7af5",
         "size": 15025248
       },
       "post": {
         "file": "ui_gachacover_cover_10160.unity3d",
-        "md5": "6de2776196181a7402709602493c745a",
-        "sha256": "9fa2d5acee96d4c4f4655ca4b36cc6bde4c1aedb50edc6757b856c83269af898",
-        "size": 15171440
+        "md5": "31272d85ae8dd9375ec99d6469340638",
+        "sha256": "8cd24924b9e96c949bbf01c4f87b95944e7a94a32e088e18032b46d98a79c208",
+        "size": 15171447
       }
     },
     {
-      "layer": "IR",
+      "layer": "PS",
       "name": "ui_gachacover_cover_11110.unity3d",
       "official": {
         "exists": true,
-        "md5": "de542cd37a5a97da4db72bf6c3be073d",
-        "sha256": "51147d8752e80483553f857a4cc27309386ab0a40343ab1cc6f80076b105a6b8",
-        "size": 16659461
+        "md5": "7ff265901d6053230ed64e8e9ca606b0",
+        "sha256": "848e454c2e23819e6474d641c84b74b00f0c70a5a277680acf901045d466451f",
+        "size": 16659353
       },
       "post": {
         "file": "ui_gachacover_cover_11110.unity3d",
-        "md5": "6c8096cc19def075187a82b488a4e22c",
-        "sha256": "b6dada09985939cc5460088432b256173ea1c278aea3cb6023c20533c4a8363d",
-        "size": 16905281
+        "md5": "aeb7e1e19598857c12a1290e50bb1412",
+        "sha256": "9ae3f91a829bcc8e55cc534de67dac85dae1141e1140931b089a6928bf64026b",
+        "size": 16905192
       }
     },
     {
@@ -2112,15 +2112,15 @@
       "name": "ui_gachacover_cover_11143.unity3d",
       "official": {
         "exists": true,
-        "md5": "d3605f8a817a180aeb4e95a60aa8fbe9",
-        "sha256": "774e55aed8c090fb4dd4b58f85204691c83fa69c96a58d1f701a23a964dc076e",
-        "size": 14430870
+        "md5": "0142442edd174bfb4f9df94db9065f88",
+        "sha256": "7727744f56c5f82d794eda8ce7e2426b7c6313fec51dcc72e1035dd39cd32550",
+        "size": 14430934
       },
       "post": {
         "file": "ui_gachacover_cover_11143.unity3d",
-        "md5": "ad65dbe12efa12dd9578e37207bfefa5",
-        "sha256": "d89bf43711906535261827fc11b5a1bc3bb2e3d181d5971602e8eac2898e149a",
-        "size": 14517661
+        "md5": "71fd2c8c8c02ebe19c59315e52cbbb7a",
+        "sha256": "ce2e7540c7260cc2b669c697ca88819bf7355053170b5d3b719b7d1860a623d3",
+        "size": 14517810
       }
     },
     {
@@ -2128,15 +2128,63 @@
       "name": "ui_gachacover_cover_20161.unity3d",
       "official": {
         "exists": true,
-        "md5": "8645c03889c4af0bab43e81a1a35a491",
-        "sha256": "c1dbf6a70d2b324d7f10b9485d7c7925406e090da6f5140b3cc6fce298fc46d5",
-        "size": 7363372
+        "md5": "aabec94b472eeea0c32a763ad28dd270",
+        "sha256": "f195fb051be3477397af99b4e6aa9dcacfff70a762a530d4becaed1fc52f387d",
+        "size": 7359707
       },
       "post": {
         "file": "ui_gachacover_cover_20161.unity3d",
-        "md5": "30a4c28535f5d78d4b0cfb4bb5bc01c6",
-        "sha256": "e211de1f543b462220044e7d13a750704f0c97c0416c935871be63dcfd751e4c",
-        "size": 7435462
+        "md5": "c847d948e0ca319025a64a6f1110ee46",
+        "sha256": "db74509f9156047658eca93d3a2fb93ca21b6aeca318903394a86ede67ea15c4",
+        "size": 7431665
+      }
+    },
+    {
+      "name": "ui_activity__520001.unity3d",
+      "layer": "PS",
+      "official": {
+        "exists": true,
+        "md5": "4a67f9407a100e2e55fdbecb40891c87",
+        "sha256": "1515309690003dd649f48e97f568a1985142cbbcd0d801f813ef7c6d78707cb9",
+        "size": 10152689
+      },
+      "post": {
+        "file": "ui_activity__520001.unity3d",
+        "md5": "f0ab37b50cc69820295707a9e3266a3c",
+        "sha256": "caf9413c18c94c44346de524f5c00655c441c0870519d5c3f26f8c227bb27231",
+        "size": 10266129
+      }
+    },
+    {
+      "name": "ui_gachacover_cover_20139.unity3d",
+      "layer": "PS",
+      "official": {
+        "exists": true,
+        "md5": "8f0fbfa2675d125c8e63b02b65cc380d",
+        "sha256": "2a57d8000fbce89469972a53a2c5a9ebdbcb75388cfd30f98f102a20f4075516",
+        "size": 10886417
+      },
+      "post": {
+        "file": "ui_gachacover_cover_20139.unity3d",
+        "md5": "db9288502982a9cecdca8896311fba55",
+        "sha256": "36d066004ef88111100488e4a9c79402c61c453847c1e9fd1b0f08295bc23d33",
+        "size": 11909377
+      }
+    },
+    {
+      "name": "ui_big_sprites.unity3d",
+      "layer": "PS",
+      "official": {
+        "exists": true,
+        "md5": "5254c0e89df1aed07b82fdbd1ca1a560",
+        "sha256": "062027d1efec46ee16972d9cdbf46650d5500c48217355106a5ed71c7d179a58",
+        "size": 83298472
+      },
+      "post": {
+        "file": "ui_big_sprites.unity3d",
+        "md5": "bf9a02230550430510bfe51ee6800eea",
+        "sha256": "f9d30c3449239b49a53c186913df776b5005865187ae26a049e46cf6e1a7dbe1",
+        "size": 83729989
       }
     }
   ],
@@ -2176,6 +2224,42 @@
         "size": 16706666
       },
       "reason": "official-covered no-write target; detection and uninstall audit only, never automatic restore or delete by filename"
+    },
+    {
+      "layer": "IR",
+      "name": "char_avg_2d_avg3_128.unity3d",
+      "official": {
+        "md5": "dd4296ab2d1b51caff6e136e92d5a7d6",
+        "size": 845903
+      },
+      "reason": "historical target layer; audit only; never overwrite or delete"
+    },
+    {
+      "layer": "IR",
+      "name": "ui_gachacover_cover_10139.unity3d",
+      "official": {
+        "md5": "39b38b12f7d606c3bb51fd45b041f999",
+        "size": 12287722
+      },
+      "reason": "historical target layer; audit only; never overwrite or delete"
+    },
+    {
+      "layer": "IR",
+      "name": "ui_gachacover_cover_10160.unity3d",
+      "official": {
+        "md5": "32055bf448f155fa6ea6ff46af1bf7d8",
+        "size": 15025248
+      },
+      "reason": "historical target layer; audit only; never overwrite or delete"
+    },
+    {
+      "layer": "IR",
+      "name": "ui_gachacover_cover_11110.unity3d",
+      "official": {
+        "md5": "de542cd37a5a97da4db72bf6c3be073d",
+        "size": 16659461
+      },
+      "reason": "historical target layer; audit only; never overwrite or delete"
     }
   ]
 }
